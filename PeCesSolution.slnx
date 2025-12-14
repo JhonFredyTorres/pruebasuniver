@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../PeCes.Datos/PeCes.Datos/PeCes.Datos.csproj" Id="0879e9f2-c379-44a6-89ac-d548c509f946" />
+  <Project Path="../PeCes.Negocio/PeCes.Negocio/PeCes.Negocio.csproj" Id="148c83a2-ff78-4b3f-b224-1403a6c2cf5f" />
+  <Project Path="../PeCes.Web/PeCes.Web/PeCes.Web.csproj" Id="d1a1422f-b8ab-4119-a699-3dacf84e992c" />
+</Solution>
